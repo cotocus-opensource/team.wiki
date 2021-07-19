@@ -8,10 +8,10 @@
 | Websites  | Editor | Author |
 | :------------ |:---------------:| -----:|
 | https://www.devopsschool.com/      | Rajesh | All |
-| https://www.scmgalaxy.com/      | Amardeep - Ajay - Vijay - Ashwani - Amit        |   All |
-| https://www.bestdevops.com/ |  Pradeep - Sr Shashank - Jr Shashank - Vikas - Bikas        | All  | 
-| https://www.aiuniverse.xyz/ |  Sam - Rakesh - Dharmendra        | All  | 
-| http://www.thedataops.org/ |  NA    | All  | 
+| https://www.scmgalaxy.com/      | Amardeep - Ajay - Vijay - Ashwani - Jr Shashank - Vikas        |   All |
+| https://www.bestdevops.com/ |  Pradeep - Sr Shashank - Bikas - Ravi  | All  | 
+| https://www.aiuniverse.xyz/ |  Rakesh - Dharmendra  | All  | 
+| http://www.thedataops.org/ |  Sam - Amit | All  | 
 | http://www.theaiops.com/ |  NA    | All  | 
 
 
