@@ -14,12 +14,13 @@
 | http://www.thedataops.org/ |  Sam - Amit | All  | 
 | http://www.theaiops.com/ |  NA    | All  | 
 
+# Alexa Ranking  
 
 | AlexaRanking  | devopsschool.com | scmgalaxy.com | bestdevops.com | aiuniverse.xyz | thedataops.org | theaiops.com |
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
 | 19th July 2021 | 29460/3998 | 193485/27241| 993647/82044 | 1203755/84929 | TBD | TBD |
 
-
+# Number of Posts on Sites
 
 | #OfPosts| devopsschool.com | scmgalaxy.com | bestdevops.com | aiuniverse.xyz | thedataops.org | theaiops.com |
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
