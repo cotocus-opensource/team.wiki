@@ -5,7 +5,7 @@
 ***
 
 
-| Websites  | Editor | Author |
+| Websites  | Owner | Author |
 | :------------ |:---------------:| -----:|
 | https://www.devopsschool.com/      | Rajesh | All |
 | https://www.scmgalaxy.com/      | Amardeep - Ajay - Vijay - Ashwani - Jr Shashank - Vikas        |   All |
