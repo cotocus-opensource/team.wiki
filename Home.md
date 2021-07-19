@@ -1,6 +1,6 @@
 # List of Dev Blogger and their Owners
 
-## Editor Has Capabilities to insert Gist Code
+## Editor/Owner Has Capabilities to insert Gist Code
 
 ***
 
