@@ -5,14 +5,14 @@
 ***
 
 
-| Websites  | Owner | Author |
-| :------------ |:---------------:| -----:|
-| https://www.devopsschool.com/      | Rajesh | All |
-| https://www.scmgalaxy.com/      | Amardeep - Ajay - Vijay - Ashwani - Jr Shashank - Vikas        |   All |
-| https://www.bestdevops.com/ |  Pradeep - Sr Shashank - Bikas - Ravi  | All  | 
-| https://www.aiuniverse.xyz/ |  Rakesh - Dharmendra  | All  | 
-| http://www.thedataops.org/ |  Sam - Amit | All  | 
-| http://www.theaiops.com/ |  NA    | All  | 
+| Websites  | Owner | Editor | Author |
+| :------------ |:---------------:|:---------------:| -----:|
+| https://www.devopsschool.com/    | Rajesh| Rajesh | All |
+| https://www.scmgalaxy.com/      | Amardeep | Amardeep - Ajay - Vijay - Ashwani - Jr Shashank - Vikas        |   All |
+| https://www.bestdevops.com/ |  Pradeep |  Pradeep - Sr Shashank - Bikas - Ravi  | All  | 
+| https://www.aiuniverse.xyz/ |  Rakesh   | Rakesh- Dharmendra  | All  | 
+| http://www.thedataops.org/ |  Sam | Sam - Amit | All  | 
+| http://www.theaiops.com/ |  NA   |  NA    | All  | 
 
 # Alexa Ranking  
 
