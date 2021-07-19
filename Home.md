@@ -13,3 +13,8 @@
 | https://www.aiuniverse.xyz/ |  Sam - Rakesh - Dharmendra        | All  | 
 | http://www.thedataops.org/ |  NA    | All  | 
 | http://www.theaiops.com/ |  NA    | All  | 
+
+
+| AlexaRanking  | devopsschool.com | scmgalaxy.com | bestdevops.com | aiuniverse.xyz | thedataops.org | theaiops.com |
+| :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
+| 19th July 2021 | TBD | TBD | TBD |TBD | TBD | TBD |
