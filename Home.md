@@ -229,3 +229,22 @@
 | Rahul | ireviewed.com 	| 0 | # | # | # | # | # |
 | Narayan | ireviewed.com 	| 0 | # | # | # | # | # |
 | Uttam | ireviewed.com 	| 0 | # | # | # | # | # |
+
+
+# DM TEAM Consolidated ALL LIFE TIME
+
+| Name | Site | 07/21 | 08/21 | 09/21 | 10/21 | 11/21 | 12/21 |
+| :----- |:-------:|---------:| -----:| -----:| -----:| -----:| -----:|
+| Rajesh 	| All 	| 2483 | # | # | # | # | # |
+| Mantosh 	| All	| 199 | # | # | # | # | # |
+| Ravi 		| All 	| 4 | # | # | # | # | #	|
+| Anikta 	| All	| 0 | # | # | # | # | # |
+| Rishav 	| All	| 0 | # | # | # | # | # |
+| Bittu 	| All| 	| 97 | # | # | # | # | #	|
+| Anil 		| All	| 40 | # | # | # | # | # |
+| Manish 	| All	| 13 | # | # | # | # | # |
+| Samrat 	| All	| 0 | # | # | # | # | # |
+| Biraj 	| All	| 16 | # | # | # | # | # |
+| Rahul 	| All	| 0 | # | # | # | # | # |
+| Narayan 	| All	| 88 | # | # | # | # | # |
+| Uttam 	| All	| 0 | # | # | # | # | # |
