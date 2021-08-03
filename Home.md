@@ -27,3 +27,26 @@
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
 | 19th July 2021 | 3222 | 1906 | 4900 | 4700 | 0 | 0 |
 | 3rd Aug 2021 | 3389 | 1963 | 5096 | 4731| 13 | 0 |
+
+
+
+# Dev Team Post Count
+
+| Name | Site | 07/21 | 08/21 | 09/21 | 10/21 | 11/21 | 12/21 |
+| :------------ |:---------------:|:---------------:| -----:| -----:| -----:| -----:| -----:|
+| Amardeep    | scmgalaxy.com 	| 3 | # | # | # | # | # |
+| Ajay    | scmgalaxy.com 	| 37 | # | # | # | # | # |
+| Vijay    | scmgalaxy.com 	| 33 | # | # | # | # | # |	
+| Ashwani    | scmgalaxy.com 	| 26 | # | # | # | # | # |
+| Vikas    | scmgalaxy.com 	| 41 | # | # | # | # | # |
+| Rajesh    | scmgalaxy.com 	| 18 | # | # | # | # | # |
+| Pradeep   | bestdevops.com 	| 3 | # | # | # | # | # |
+| sushant  | bestdevops.com 	| 0 | # | # | # | # | # |
+| Bikas  | bestdevops.com 	| 9 | # | # | # | # | # |
+| Rajesh | bestdevops.com 	| 14 | # | # | # | # | # |
+| Rakesh  | aiuniverse.xyz 	| 9 | # | # | # | # | # |
+| Dharmendra  | aiuniverse.xyz 	| 10 | # | # | # | # | # |
+| Rajesh  | aiuniverse.xyz 	| 0 | # | # | # | # | # |
+| Sam | thedataops.org 		| 0 | # | # | # | # | # |
+| Amit | thedataops.org 	| 12 | # | # | # | # | # |
+| Rajesh | thedataops.org 	| 0 | # | # | # | # | # |
