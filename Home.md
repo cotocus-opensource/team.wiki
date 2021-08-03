@@ -21,6 +21,16 @@
 | 19th July 2021 | 29460/3998 | 193485/27241| 993647/82044 | 1203755/84929 | TBD | TBD |
 | 3rd Aug 2021 | 28525/3848| 162368/14856 | 561169/46838 | 824569/68412 | 3101262/0 | TBD |
 
+# Alexa Ranking PRODUCTS  
+
+| AlexaRanking  | devopsschool | professnow | myhospitalnow | holidaylandmark | wizbrand | stocksmantra |
+| :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
+| Lead | Rajesh | Mantosh | Rajesh | Biraj | Bittu | Rajesh |
+| Lead | Amardeep | Pradeep | Amardeep | Rakesh | Sam | Ravi |
+| :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
+| 3rd Aug 2021 | 28525/3848| 276187/69740 | 312535/53076 | 989385/0 | 456504/50226 | 1232815/0 |
+
+
 # Number of Posts on Sites
 
 | #OfPosts| devopsschool.com | scmgalaxy.com | bestdevops.com | aiuniverse.xyz | thedataops.org | theaiops.com |
