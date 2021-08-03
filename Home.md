@@ -240,7 +240,7 @@
 | Ravi 		| All 	| 4 | # | # | # | # | #	|
 | Anikta 	| All	| 0 | # | # | # | # | # |
 | Rishav 	| All	| 0 | # | # | # | # | # |
-| Bittu 	| All| 	| 97 | # | # | # | # | #	|
+| Bittu 	| All 	| 97 | # | # | # | # | # |
 | Anil 		| All	| 40 | # | # | # | # | # |
 | Manish 	| All	| 13 | # | # | # | # | # |
 | Samrat 	| All	| 0 | # | # | # | # | # |
