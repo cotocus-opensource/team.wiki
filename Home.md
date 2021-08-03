@@ -25,10 +25,9 @@
 
 | AlexaRanking  | devopsschool | professnow | myhospitalnow | holidaylandmark | wizbrand | stocksmantra |
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
-| Lead | Rajesh | Mantosh | Rajesh | Biraj | Bittu | Rajesh |
+| mgr | Rajesh | Mantosh | Rajesh | Biraj | Bittu | Rajesh |
 | Lead | Amardeep | Pradeep | Amardeep | Rakesh | Sam | Ravi |
-| :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
-| 3rd Aug 2021 | 28525/3848| 276187/69740 | 312535/53076 | 989385/0 | 456504/50226 | 1232815/0 |
+| 3/8/21 | 28525/3848| 276187/69740 | 312535/53076 | 989385/0 | 456504/50226 | 1232815/0 |
 
 
 # Number of Posts on Sites
