@@ -62,22 +62,6 @@
 | Rajesh | thedataops.org 	| 0 | # | # | # | # | # |
 
 
-| Name | Site | 07/21 | 08/21 | 09/21 | 10/21 | 11/21 | 12/21 |
-| :----- |:-------:|---------:| -----:| -----:| -----:| -----:| -----:|
-| Rajesh | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Mantosh | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Ravi | devopsschool.com	| 2362 | # | # | # | # | # |
-| Anikta | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Rishav | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Bittu | devopsschool.com	| 2362 | # | # | # | # | # |
-| Anil | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Manish | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Samrat | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Biraj | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Rahul | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Narayan | devopsschool.com 	| 2362 | # | # | # | # | # |
-| Uttam | devopsschool.com 	| 2362 | # | # | # | # | # |
-
 # DM team post for devopsschool.com
 
 | Name | Site | 07/21 | 08/21 | 09/21 | 10/21 | 11/21 | 12/21 |
