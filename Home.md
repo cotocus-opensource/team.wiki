@@ -19,6 +19,7 @@
 | AlexaRanking  | devopsschool.com | scmgalaxy.com | bestdevops.com | aiuniverse.xyz | thedataops.org | theaiops.com |
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
 | 19th July 2021 | 29460/3998 | 193485/27241| 993647/82044 | 1203755/84929 | TBD | TBD |
+| 3rd Aug 2021 | 28525/3848| 162368/14856 | 561169/46838 | 824569/68412 | 3101262/0 | TBD |
 
 # Number of Posts on Sites
 
