@@ -25,4 +25,5 @@
 
 | #OfPosts| devopsschool.com | scmgalaxy.com | bestdevops.com | aiuniverse.xyz | thedataops.org | theaiops.com |
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
-| 19th July 2021 | 3422 | 1906 | 5149 | 4756| 0 | 0 |
+| 19th July 2021 | 3222 | 1906 | 4900 | 4700 | 0 | 0 |
+| 3rd Aug 2021 | 3389 | 1963 | 5096 | 4731| 13 | 0 |
