@@ -20,14 +20,15 @@
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
 | 19th July 2021 | 29460/3998 | 193485/27241| 993647/82044 | 1203755/84929 | TBD | TBD |
 | 3rd Aug 2021 | 28525/3848| 162368/14856 | 561169/46838 | 824569/68412 | 3101262/0 | TBD |
-
+| 9th Sept 2021 | 26275/2947| 105464/9274 | 420247/61428 | 637120/102534 | 696610/47288 | 6620294/0 |
 # Alexa Ranking PRODUCTS  
 
-| AlexaRanking  | devopsschool | professnow | myhospitalnow | holidaylandmark | wizbrand | stocksmantra |
+| AlexaRanking  | devopsschool.com | professnow.com | myhospitalnow.com | holidaylandmark.com | wizbrand.com | stocksmantra.in |
 | :------------: | :---------------: | :-----: | :------------: |:---------------:| :-----: | :-----: |
 | mgr | Rajesh | Mantosh | Rajesh | Biraj | Bittu | Rajesh |
 | Lead | Amardeep | Pradeep | Amardeep | Rakesh | Sam | Ravi |
-| 3/8/21 | 28525/3848| 276187/69740 | 312535/53076 | 989385/0 | 456504/50226 | 1232815/0 |
+| 3/8/21 | 28525/3848 | 276187/69740 | 312535/53076 | 989385/0 | 456504/50226 | 1232815/0 |
+| 9/9/21 | 26275/2947 | 347527/88712 | 391858/50554 | 1063335/0 | 235500/18968 | 973296/0 |
 
 
 # Number of Posts on Sites
